@@ -13,35 +13,32 @@ export const config: Config = {
   },
   // [{month: MM, day: DD}]
   holidays: [
-    { month: 1, day: 1 },
-    { month: 1, day: 6 },
-    { month: 4, day: 17 },
-    { month: 4, day: 18 },
-    { month: 5, day: 1 },
-    { month: 6, day: 9 },
-    { month: 7, day: 25 },
-    { month: 7, day: 28 },
-    { month: 8, day: 15 },
-    { month: 9, day: 15 },
-    { month: 11, day: 1 },
-    { month: 12, day: 6 },
-    { month: 12, day: 8 },
-    { month: 12, day: 25 },
+    { month: 1, day: 1 }, // National
+    { month: 1, day: 6 }, // National
+    { month: 4, day: 3 }, // National
+    { month: 5, day: 1 }, // National
+    { month: 5, day: 25 }, // Local
+    { month: 7, day: 28 }, // Regional
+    { month: 8, day: 15 }, // National
+    { month: 9, day: 15 }, // Regional
+    { month: 10, day: 12 }, // National
+    { month: 12, day: 7 }, // Regional
+    { month: 12, day: 8 }, // National
+    { month: 12, day: 25 }, // National
   ],
   // [{start: {month: MM, day: DD}, end: {month: MM, day: DD}}] both included
   vacations: [
-    { start: { month: 1, day: 2 }, end: { month: 1, day: 3 } }, // Christmas Vacations 2024
-    { start: { month: 3, day: 7 }, end: { month: 3, day: 7 } }, // Growth Day
-    { start: { month: 6, day: 25 }, end: { month: 6, day: 27 } }, // WRONG Vacations from 2024
-    { start: { month: 6, day: 27 }, end: { month: 6, day: 27 } }, // Growth Day
-    { start: { month: 7, day: 16 }, end: { month: 8, day: 1 } }, // Summer Vacations I
-    { start: { month: 9, day: 2 }, end: { month: 9, day: 5 } }, // Summer Vacations II
-    { start: { month: 12, day: 5 }, end: { month: 12, day: 5 } }, // Constitution Day
-    { start: { month: 12, day: 22 }, end: { month: 12, day: 31 } }, // Christmas Vacations
-
-    // { start: { month: 7, day: 16 }, end: { month: 7, day: 18 } },
+    // 31 days + 5 from previous year
+    { start: { month: 1, day: 2 }, end: { month: 1, day: 5 } }, // New Year 1 (2;2)
+    { start: { month: 1, day: 7 }, end: { month: 1, day: 9 } }, // New Year 2 (3;5)
+    { start: { month: 1, day: 26 }, end: { month: 1, day: 26 } }, // Depor - Racing (1;6)
+    { start: { month: 4, day: 23 }, end: { month: 4, day: 24 } }, // Surgery (2;8)
+    { start: { month: 5, day: 29 }, end: { month: 5, day: 29 } }, // Megadeth (1;9)
+    { start: { month: 6, day: 22 }, end: { month: 7, day: 10 } }, // Summer Vacation (15;24)
+    { start: { month: 8, day: 17 }, end: { month: 8, day: 21 } }, // Malaga's Fair (5;29)
   ],
-  sickLeaves: [{ start: { month: 11, day: 6 }, end: { month: 11, day: 21 } }],
+  // [{start: {month: MM, day: DD}, end: {month: MM, day: DD}}] both included
+  sickLeaves: [],
 };
 
 type Config = {
