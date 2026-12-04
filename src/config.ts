@@ -36,6 +36,7 @@ export const config: Config = {
     { start: { month: 5, day: 29 }, end: { month: 5, day: 29 } }, // Megadeth (1;9)
     { start: { month: 6, day: 22 }, end: { month: 7, day: 10 } }, // Summer Vacation (15;24)
     { start: { month: 8, day: 17 }, end: { month: 8, day: 21 } }, // Malaga's Fair (5;29)
+    { start: { month: 12, day: 14 }, end: { month: 12, day: 22 } }, // Sevilla's football trip (7; 36)
   ],
   // [{start: {month: MM, day: DD}, end: {month: MM, day: DD}}] both included
   sickLeaves: [],
